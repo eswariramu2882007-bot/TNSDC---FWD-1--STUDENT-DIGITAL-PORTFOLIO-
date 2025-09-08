@@ -1,0 +1,150 @@
+body {
+
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+  background: #0f172a;
+
+  color: white;
+
+}
+header {
+
+  background: #1e293b;
+
+  padding: 15px 30px;
+
+  position: fixed;
+
+  width: 100%;
+ top: 0;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  z-index: 1000;
+
+} 
+header h1 {
+
+  margin: 0;
+
+  font-size: 22px;
+
+  color: #38bdf8;
+
+}
+nav a {
+
+  margin: 0 15px;
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+nav a:hover {
+
+  color: #38bdf8;
+
+}
+
+section {
+
+  padding: 100px 20px;
+
+  min-height: 100vh;
+  }
+
+#home {
+
+  text-align: center;
+
+}
+#home h2 {
+
+  font-size: 35px;
+
+}
+
+#about, #projects, #skills, #contact {
+
+  background: #1e293b;
+
+  margin: 20px 0;
+
+  border-radius: 12px;
+
+  padding: 30px;
+  }
+
+.skills-list {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+}
+.skill {
+
+  background: #38bdf8;
+
+  color: black;
+
+  padding: 10px 20px;
+
+  border-radius: 20px;
+
+  font-weight: bold;
+
+}
+.project {
+
+  margin-bottom: 20px;
+
+  background: #0f172a;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+}
+footer {
+
+  text-align: center;
+
+  padding: 20px;
+
+  background: #1e293b;
+
+}
+button {
+
+  background: #38bdf8;
+
+  border: none;
+
+  padding: 10px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+}
+
+button:hover {
+  
+  background: #0ea5e9;
+  
+
+}
